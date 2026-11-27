@@ -1,0 +1,112 @@
+@import "tailwindcss";
+
+:root {
+  --bg-primary: #e4ece9;
+  --bg-secondary: #eff5f2;
+  --bg-elevated: #e9f1ee;
+  --bg-subtle: #d7e4df;
+  --border-subtle: rgba(19, 42, 38, 0.11);
+  --border-strong: rgba(19, 42, 38, 0.22);
+  --text-primary: #132a26;
+  --text-secondary: #2e4a45;
+  --text-muted: #4a6862;
+  --accent-primary: #4338ca;
+  --accent-primary-hover: #3730a3;
+  --accent-primary-soft: rgba(67, 56, 202, 0.11);
+  --accent-secondary: #0f766e;
+  --accent-secondary-soft: rgba(15, 118, 110, 0.11);
+  --positive: #065f46;
+  --positive-soft: rgba(6, 95, 70, 0.12);
+  --warning: #92400e;
+  --warning-soft: rgba(146, 64, 14, 0.12);
+  --negative: #9f1239;
+  --negative-soft: rgba(159, 18, 57, 0.12);
+  --chart-grid: rgba(19, 42, 38, 0.09);
+  --chart-axis: #3e5c56;
+  --shadow-card: 0 8px 24px rgba(19, 42, 38, 0.06), 0 1px 3px rgba(19, 42, 38, 0.04);
+  color-scheme: light;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--bg-primary);
+  background-image:
+    radial-gradient(circle at 12% 0%, rgba(15, 118, 110, 0.09), transparent 44%),
+    radial-gradient(circle at 88% 10%, rgba(67, 56, 202, 0.07), transparent 40%);
+  background-attachment: fixed;
+  color: var(--text-primary);
+  font-family: var(--font-inter), system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.6;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.surface-card {
+  background-color: var(--bg-secondary);
+  border: 1px solid var(--border-subtle);
+  box-shadow: var(--shadow-card);
+}
+
+.surface-elevated {
+  background-color: var(--bg-elevated);
+  border: 1px solid var(--border-subtle);
+}
+
+.focus-ring:focus-visible,
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid var(--accent-primary);
+  outline-offset: 2px;
+}
+
+input[type="range"] {
+  accent-color: var(--accent-primary);
+  cursor: pointer;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+@media print {
+  body {
+    background: #ffffff !important;
+    background-image: none !important;
+    color: #0f172a !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .print-break-inside-avoid {
+    break-inside: avoid;
+  }
+  .surface-card,
+  .surface-elevated {
+    box-shadow: none !important;
+    border: 1px solid #cbd5e1 !important;
+    background: #ffffff !important;
+  }
+}
