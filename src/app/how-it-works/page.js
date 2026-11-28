@@ -4,7 +4,7 @@ import { Breadcrumbs } from "@/components/layout/Breadcrumbs";
 export const metadata = {
   title: "How It Works",
   description:
-    "See how What If Lab calculates results, handles rising prices (inflation), and explains what is left out.",
+    "See how Knewif calculates results, handles rising prices (inflation), and explains what is left out.",
   alternates: {
     canonical: "/how-it-works",
   },
@@ -17,7 +17,7 @@ export default function HowItWorksPage() {
 
       <article className="surface-card space-y-6 rounded-2xl p-6 sm:p-8">
         <h1 className="text-3xl font-bold tracking-tight" style={{ color: "var(--text-primary)" }}>
-          How What If Lab Works
+          How Knewif Works
         </h1>
 
         <section className="space-y-2">
@@ -34,7 +34,7 @@ export default function HowItWorksPage() {
             2. Face Value vs. Today&apos;s Buying Power
           </h2>
           <p className="text-sm leading-relaxed sm:text-base" style={{ color: "var(--text-secondary)" }}>
-            When prices rise over time (inflation), future money buys less. Where it matters — like salary growth, emergency funds, career breaks, and renting vs. buying — What If Lab shows both the future rupee/dollar amount and what it is worth in today&apos;s money.
+            When prices rise over time (inflation), future money buys less. Where it matters — like salary growth, emergency funds, career breaks, and renting vs. buying — Knewif shows both the future rupee/dollar amount and what it is worth in today&apos;s money.
           </p>
         </section>
 

@@ -16,17 +16,17 @@ const jetbrainsMono = JetBrains_Mono({
   display: "swap",
 });
 
-const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://whatiflab.app";
+const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://knewif.app";
 
 export const metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "What If Lab — Interactive Life Decision Simulator",
-    template: "%s | What If Lab",
+    default: "Knewif — Interactive Life Decision Simulator",
+    template: "%s | Knewif",
   },
   description:
     "Explore possibilities, compare outcomes, and make more informed career, money, and business decisions with 18 transparent deterministic simulators.",
-  applicationName: "What If Lab",
+  applicationName: "Knewif",
   manifest: "/manifest.webmanifest",
   icons: {
     icon: [{ url: "/icons/icon.svg", type: "image/svg+xml" }],
@@ -35,14 +35,14 @@ export const metadata = {
   },
   openGraph: {
     type: "website",
-    siteName: "What If Lab",
-    title: "What If Lab — Before You Decide, See What Could Happen.",
+    siteName: "Knewif",
+    title: "Knewif — Before You Decide, See What Could Happen.",
     description:
       "Interactive decision simulation platform for career moves, personal finance, and business scenarios.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "What If Lab — Life Decision Simulator",
+    title: "Knewif — Life Decision Simulator",
     description:
       "Model variables, compare Conservative/Moderate/Optimistic scenarios, and inspect trade-offs before you decide.",
   },

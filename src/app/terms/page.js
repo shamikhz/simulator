@@ -3,7 +3,7 @@ import { Breadcrumbs } from "@/components/layout/Breadcrumbs";
 export const metadata = {
   title: "Terms & Disclaimer",
   description:
-    "Simple terms of use and learning disclaimer for What If Lab.",
+    "Simple terms of use and learning disclaimer for Knewif.",
   alternates: {
     canonical: "/terms",
   },
@@ -27,7 +27,7 @@ export default function TermsPage() {
             color: "var(--text-primary)",
           }}
         >
-          <strong>Please Note:</strong> What If Lab is a learning and planning tool only. Nothing here is personal financial, investment, tax, legal, or career advice.
+          <strong>Please Note:</strong> Knewif is a learning and planning tool only. Nothing here is personal financial, investment, tax, legal, or career advice.
         </div>
 
         <h2 className="text-lg font-semibold" style={{ color: "var(--text-primary)" }}>
@@ -48,7 +48,7 @@ export default function TermsPage() {
           3. No Guarantees
         </h2>
         <p className="text-sm leading-relaxed sm:text-base" style={{ color: "var(--text-secondary)" }}>
-          What If Lab is provided &ldquo;as is&rdquo; with no guarantee that results fit your exact situation. You are responsible for the decisions you make.
+          Knewif is provided &ldquo;as is&rdquo; with no guarantee that results fit your exact situation. You are responsible for the decisions you make.
         </p>
       </article>
     </div>

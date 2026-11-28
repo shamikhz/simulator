@@ -45,7 +45,7 @@ export function Navbar() {
           >
             <FlaskConical className="h-5 w-5" aria-hidden="true" />
           </span>
-          <span className="text-base sm:text-lg">What If Lab</span>
+          <span className="text-base sm:text-lg">Knewif</span>
         </Link>
 
         <nav aria-label="Primary navigation" className="hidden items-center gap-1 md:flex">

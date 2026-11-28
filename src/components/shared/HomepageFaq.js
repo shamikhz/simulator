@@ -5,8 +5,8 @@ import { ChevronDown, ChevronUp } from "lucide-react";
 
 const FAQS = [
   {
-    q: "How is What If Lab different from a regular calculator?",
-    a: "A regular calculator gives you just one answer. What If Lab lets you test cautious, balanced, and best-case situations, see charts over months or years, compare two choices side by side, and spot hidden risks.",
+    q: "How is Knewif different from a regular calculator?",
+    a: "A regular calculator gives you just one answer. Knewif lets you test cautious, balanced, and best-case situations, see charts over months or years, compare two choices side by side, and spot hidden risks.",
   },
   {
     q: "Are these numbers guaranteed to happen?",

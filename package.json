@@ -1,8 +1,8 @@
 {
-  "name": "what-if-lab",
+  "name": "knewif",
   "version": "1.0.0",
   "private": true,
-  "description": "What If Lab — Interactive Life Decision Simulation Platform",
+  "description": "Knewif — Interactive Life Decision Simulation Platform",
   "scripts": {
     "dev": "next dev",
     "build": "next build",

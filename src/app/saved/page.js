@@ -4,7 +4,7 @@ import { SavedScenariosManager } from "@/components/shared/SavedScenariosManager
 export const metadata = {
   title: "Saved Scenarios",
   description:
-    "Reopen, duplicate, delete, export, or import your locally saved What If Lab decision scenarios.",
+    "Reopen, duplicate, delete, export, or import your locally saved Knewif decision scenarios.",
   alternates: {
     canonical: "/saved",
   },

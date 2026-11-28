@@ -4,7 +4,7 @@ import { SimulatorSearch } from "@/components/navigation/SimulatorSearch";
 export const metadata = {
   title: "Explore All 18 Decision Simulators",
   description:
-    "Browse and search all 18 Career, Money, and Business decision simulators in What If Lab.",
+    "Browse and search all 18 Career, Money, and Business decision simulators in Knewif.",
   alternates: {
     canonical: "/explore",
   },

@@ -1,7 +1,7 @@
 export default function manifest() {
   return {
-    name: "What If Lab — Life Decision Simulator",
-    short_name: "What If Lab",
+    name: "Knewif — Life Decision Simulator",
+    short_name: "Knewif",
     description:
       "Interactive Life Decision Simulator with 18 simple tools across Career, Money, and Business.",
     start_url: "/",

@@ -75,7 +75,7 @@ export function SimulatorWorkspace({ simulator, initialScenarioId = null }) {
       return;
     }
     const payload = {
-      app: "What If Lab",
+      app: "Knewif",
       simulatorId: simulator.id,
       title: simulator.title,
       exportedAt: new Date().toISOString(),
@@ -264,34 +264,7 @@ export function SimulatorWorkspace({ simulator, initialScenarioId = null }) {
             const preset = simulator.presets?.[key];
             if (!preset) return null;
             const active = presetKey === key;
-            const handleExportReport = () => {
-    if (!validation.valid) {
-      setToast({ tone: "error", message: "Fix validation errors before exporting." });
-      return;
-    }
-    const payload = {
-      app: "What If Lab",
-      simulatorId: simulator.id,
-      title: simulator.title,
-      exportedAt: new Date().toISOString(),
-      horizonMonths,
-      currency,
-      presetKey,
-      inputs: validation.normalized,
-      primaryOutcome: currentResult.primaryOutcome,
-      secondaryMetrics: currentResult.secondaryMetrics,
-    };
-    const blob = new Blob([JSON.stringify(payload, null, 2)], { type: "application/json" });
-    const url = URL.createObjectURL(blob);
-    const a = document.createElement("a");
-    a.href = url;
-    a.download = `${simulator.slug}-${horizonMonths}m-report.json`;
-    a.click();
-    URL.revokeObjectURL(url);
-    setToast({ tone: "success", message: "Exported simulation report JSON." });
-  };
-
-  return (
+            return (
               <button
                 key={key}
                 type="button"
@@ -325,34 +298,7 @@ export function SimulatorWorkspace({ simulator, initialScenarioId = null }) {
           </span>
           {(simulator.supportedHorizons || [3, 6, 12, 24]).map((m) => {
             const active = horizonMonths === m;
-            const handleExportReport = () => {
-    if (!validation.valid) {
-      setToast({ tone: "error", message: "Fix validation errors before exporting." });
-      return;
-    }
-    const payload = {
-      app: "What If Lab",
-      simulatorId: simulator.id,
-      title: simulator.title,
-      exportedAt: new Date().toISOString(),
-      horizonMonths,
-      currency,
-      presetKey,
-      inputs: validation.normalized,
-      primaryOutcome: currentResult.primaryOutcome,
-      secondaryMetrics: currentResult.secondaryMetrics,
-    };
-    const blob = new Blob([JSON.stringify(payload, null, 2)], { type: "application/json" });
-    const url = URL.createObjectURL(blob);
-    const a = document.createElement("a");
-    a.href = url;
-    a.download = `${simulator.slug}-${horizonMonths}m-report.json`;
-    a.click();
-    URL.revokeObjectURL(url);
-    setToast({ tone: "success", message: "Exported simulation report JSON." });
-  };
-
-  return (
+            return (
               <button
                 key={m}
                 type="button"

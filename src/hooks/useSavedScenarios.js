@@ -11,7 +11,7 @@ import {
   importScenariosPayload,
 } from "@/lib/storage";
 
-const STORAGE_EVENT = "whatiflab:storage";
+const STORAGE_EVENT = "knewif:storage";
 const SERVER_SNAPSHOT = JSON.stringify({
   hydrated: false,
   scenarios: [],

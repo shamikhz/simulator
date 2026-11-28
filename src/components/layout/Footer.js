@@ -15,7 +15,7 @@ export function Footer() {
           <div className="md:col-span-1">
             <Link href="/" className="flex items-center gap-2 font-semibold" style={{ color: "var(--text-primary)" }}>
               <FlaskConical className="h-5 w-5" style={{ color: "var(--accent-primary)" }} aria-hidden="true" />
-              <span>What If Lab</span>
+              <span>Knewif</span>
             </Link>
             <p className="mt-3 text-sm" style={{ color: "var(--text-muted)" }}>
               Clear, honest decision tools for career, money, and business choices.
@@ -45,7 +45,7 @@ export function Footer() {
               <li><Link href="/compare" className="hover:underline">Scenario Comparison</Link></li>
               <li><Link href="/saved" className="hover:underline">Saved Scenarios</Link></li>
               <li><Link href="/how-it-works" className="hover:underline">How It Works</Link></li>
-              <li><Link href="/about" className="hover:underline">About What If Lab</Link></li>
+              <li><Link href="/about" className="hover:underline">About Knewif</Link></li>
             </ul>
           </div>
 
@@ -67,7 +67,7 @@ export function Footer() {
           className="mt-10 flex flex-col items-start justify-between gap-2 border-t pt-6 text-xs sm:flex-row sm:items-center"
           style={{ borderColor: "var(--border-subtle)", color: "var(--text-muted)" }}
         >
-          <p>© {new Date().getFullYear()} What If Lab. Simple Life Decision Simulator.</p>
+          <p>© {new Date().getFullYear()} Knewif. Simple Life Decision Simulator.</p>
           <p>No sign-up needed. Supports INR (default), USD, EUR, GBP.</p>
         </div>
       </div>

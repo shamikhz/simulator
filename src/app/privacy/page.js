@@ -3,7 +3,7 @@ import { Breadcrumbs } from "@/components/layout/Breadcrumbs";
 export const metadata = {
   title: "Privacy Policy",
   description:
-    "What If Lab runs 100% on your device with no accounts, no tracking cookies, and no server storage of your numbers.",
+    "Knewif runs 100% on your device with no accounts, no tracking cookies, and no server storage of your numbers.",
   alternates: {
     canonical: "/privacy",
   },
@@ -19,7 +19,7 @@ export default function PrivacyPage() {
           Privacy Policy
         </h1>
         <p className="text-sm leading-relaxed sm:text-base" style={{ color: "var(--text-secondary)" }}>
-          What If Lab keeps your information on your own device. You do not need an account, email address, or login to use any tool.
+          Knewif keeps your information on your own device. You do not need an account, email address, or login to use any tool.
         </p>
 
         <h2 className="text-lg font-semibold" style={{ color: "var(--text-primary)" }}>
@@ -40,7 +40,7 @@ export default function PrivacyPage() {
           3. No Ad Trackers
         </h2>
         <p className="text-sm leading-relaxed sm:text-base" style={{ color: "var(--text-secondary)" }}>
-          What If Lab does not use third-party ad trackers or sell your personal numbers.
+          Knewif does not use third-party ad trackers or sell your personal numbers.
         </p>
       </article>
     </div>

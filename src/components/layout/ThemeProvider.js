@@ -4,7 +4,7 @@ import { createContext, useContext, useCallback, useMemo, useSyncExternalStore }
 import { DEFAULT_CURRENCY } from "@/lib/currency";
 import { loadAppState, savePreferences } from "@/lib/storage";
 
-const PREFS_EVENT = "whatiflab:prefs";
+const PREFS_EVENT = "knewif:prefs";
 const SERVER_PREFS = JSON.stringify({ currency: DEFAULT_CURRENCY });
 
 function subscribePrefs(callback) {

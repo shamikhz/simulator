@@ -147,7 +147,7 @@ class CDPClient {
 }
 
 async function launchBrowser(executablePath, debugPort) {
-  const userDataDir = fs.mkdtempSync(path.join(os.tmpdir(), "whatiflab-cdp-"));
+  const userDataDir = fs.mkdtempSync(path.join(os.tmpdir(), "knewif-cdp-"));
   const proc = spawn(
     executablePath,
     [

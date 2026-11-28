@@ -1,5 +1,5 @@
 /**
- * Schema-driven input validation for all What If Lab simulators.
+ * Schema-driven input validation for all Knewif simulators.
  * Never silently substitutes invalid or missing required inputs.
  */
 

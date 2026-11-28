@@ -1,7 +1,7 @@
 import { ALL_SIMULATORS, getSimulatorUrl } from "@/data/simulators";
 import { CATEGORIES } from "@/data/categories";
 
-const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://whatiflab.app";
+const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://knewif.app";
 
 export default function sitemap() {
   const now = new Date();

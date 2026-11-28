@@ -1,4 +1,4 @@
-const CACHE_NAME = "whatiflab-v2";
+const CACHE_NAME = "knewif-v1";
 const SHELL_URLS = [
   "/",
   "/explore",

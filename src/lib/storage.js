@@ -1,6 +1,7 @@
 import { DEFAULT_CURRENCY, SUPPORTED_CURRENCY_CODES } from "@/lib/currency";
 
-export const STORAGE_KEY = "whatiflab_state_v1";
+export const STORAGE_KEY = "knewif_state_v1";
+const LEGACY_STORAGE_KEY = "whatiflab_state_v1";
 export const SCHEMA_VERSION = 1;
 const MAX_SAVED_SCENARIOS = 100;
 const MAX_RECENT_SIMULATORS = 8;
@@ -55,7 +56,7 @@ export function createDefaultState() {
 function isStorageAvailable() {
   try {
     if (typeof window === "undefined" || !window.localStorage) return false;
-    const probeKey = "__whatiflab_probe__";
+    const probeKey = "__knewif_probe__";
     window.localStorage.setItem(probeKey, "1");
     window.localStorage.removeItem(probeKey);
     return true;
@@ -164,7 +165,9 @@ export function loadAppState() {
     return { ok: false, state: createDefaultState(), error: "LocalStorage unavailable." };
   }
   try {
-    const raw = window.localStorage.getItem(STORAGE_KEY);
+    const raw =
+      window.localStorage.getItem(STORAGE_KEY) ||
+      window.localStorage.getItem(LEGACY_STORAGE_KEY);
     if (!raw) {
       return { ok: true, state: createDefaultState(), error: null };
     }
@@ -292,7 +295,7 @@ export function exportScenariosPayload() {
   const { state } = loadAppState();
   return JSON.stringify(
     {
-      app: "What If Lab",
+      app: "Knewif",
       version: SCHEMA_VERSION,
       exportedAt: new Date().toISOString(),
       savedScenarios: state.savedScenarios,

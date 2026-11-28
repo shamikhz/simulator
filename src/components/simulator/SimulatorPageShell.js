@@ -17,7 +17,7 @@ export function buildSimulatorMetadata(category, slug) {
       canonical: `/${simulator.category}/${simulator.slug}`,
     },
     openGraph: {
-      title: `${simulator.title} | What If Lab`,
+      title: `${simulator.title} | Knewif`,
       description: simulator.description,
     },
   };

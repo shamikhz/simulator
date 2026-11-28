@@ -14,7 +14,7 @@ const CATEGORY_ICONS = {
 };
 
 export const metadata = {
-  title: "What If Lab — Before You Decide, See What Could Happen",
+  title: "Knewif — Before You Decide, See What Could Happen",
   description:
     "Explore possibilities, compare outcomes, and make smarter career, money, and business decisions with 18 simple interactive simulators.",
   alternates: {
@@ -28,7 +28,7 @@ export default function HomePage() {
   const structuredData = {
     "@context": "https://schema.org",
     "@type": "WebApplication",
-    name: "What If Lab",
+    name: "Knewif",
     description:
       "Interactive Life Decision Simulator with 18 free tools across Career, Money, and Business.",
     applicationCategory: "EducationalApplication",
@@ -184,7 +184,7 @@ export default function HomePage() {
       <section aria-labelledby="how-heading">
         <div className="mb-6">
           <h2 id="how-heading" className="text-2xl font-bold tracking-tight" style={{ color: "var(--text-primary)" }}>
-            How What If Lab Works
+            How Knewif Works
           </h2>
           <p className="mt-1 text-sm" style={{ color: "var(--text-muted)" }}>
             Turn a tough question into clear numbers in under a minute.
@@ -258,7 +258,7 @@ export default function HomePage() {
               Why Test Your Decision Instead of Guessing?
             </h2>
             <p className="mt-3 text-sm leading-relaxed" style={{ color: "var(--text-secondary)" }}>
-              What If Lab never uses random numbers, fake promises, or hidden formulas. Every tool shows how it calculates the answer, compares face value with today&apos;s buying power, and tells you what costs are left out.
+              Knewif never uses random numbers, fake promises, or hidden formulas. Every tool shows how it calculates the answer, compares face value with today&apos;s buying power, and tells you what costs are left out.
             </p>
           </div>
           <div className="flex flex-wrap gap-3">
